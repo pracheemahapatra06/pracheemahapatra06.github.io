@@ -155,10 +155,10 @@
   ],
 
   "leadership": [
-    { "title": "McKinsey Forward Program", "org": "McKinsey.org", "date": "Sep 2026 –" },
-    { "title": "Technical Lead", "org": "ACM-W, Shiv Nadar IoE", "date": "Apr 2026 –" },
-    { "title": "AI/ML Team", "org": "ACM SNIoE", "date": "Oct 2025 –" },
-    { "title": "Competitive Programming Team", "org": "GDG On Campus", "date": "Sep 2024 –" },
+    { "title": "McKinsey Forward Program", "org": "McKinsey.org", "date": "Sep 2026 – Dec 2026" },
+    { "title": "Technical Lead", "org": "ACM-W, Shiv Nadar IoE", "date": "Apr 2026 – Present" },
+    { "title": "AI/ML Team", "org": "ACM SNIoE", "date": "Oct 2025 – Present" },
+    { "title": "Competitive Programming Team", "org": "GDG On Campus", "date": "Sep 2024 – Present" },
     { "title": "AWS Academy — Cloud Foundations & Architecting", "org": "Certification", "date": "Mar 2026" },
     { "title": "Deloitte Data Analytics Job Simulation", "org": "Forage", "date": "Dec 2025" }
   ],
