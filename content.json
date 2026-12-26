@@ -9,9 +9,9 @@
     "accentOnLight": "#1F6F8B",
     "defaultTheme": "dark",
     "links": [
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/YOUR-HANDLE" },
-      { "label": "GitHub", "url": "https://github.com/YOUR-HANDLE" },
-      { "label": "LeetCode", "url": "https://leetcode.com/u/YOUR-HANDLE" }
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/prachee-mahapatra-96a385211/" },
+      { "label": "GitHub", "url": "https://github.com/pracheemahapatra06" },
+      { "label": "LeetCode", "url": "https://leetcode.com/u/pm25/" }
     ],
     "footerNote": "Based in Bhubaneswar and Greater Noida"
   },
@@ -23,14 +23,12 @@
   },
 
   "now": [
-    { "title": "Teaching Assistant — Discrete Maths", "meta": "Shiv Nadar University, 90 students" },
     { "title": "Technical Lead, ACM-W", "meta": "Shiv Nadar IoE Chapter, since Apr 2026" },
-    { "title": "McKinsey Forward Program", "meta": "Structured problem solving, since Sep 2026" },
     { "title": "Building SkillSync", "meta": "FastAPI and MySQL, in progress" }
   ],
 
   "stats": [
-    { "value": "9.54", "label": "CGPA out of 10" },
+    { "value": "9.4", "label": "CGPA out of 10" },
     { "value": "4 / 4", "label": "semesters on the Dean’s List" }
   ],
 
@@ -111,7 +109,7 @@
       "org": "Shiv Nadar University",
       "place": "Greater Noida",
       "start": "2026-08",
-      "date": "Aug 2026 – Present",
+      "date": "Aug 2026 – Dec 2026",
       "points": [
         "Support a class of 90 students, breaking proofs and abstract concepts into clear, step-by-step explanations.",
         "Guide students toward efficient solutions rather than just answers."
